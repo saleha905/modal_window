@@ -14,7 +14,8 @@ The modal is hidden by default. When the user clicks the open button, JavaScript
 ## How to Run
 1. Clone or download the project:
    ```bash
-   git clone <your-repo-link>
+   git clone https://github.com/saleha905/modal_window.git
+
 2. Open index.html in your browser
 3. Click the Open Modal button to see it in action
 Project Structure
